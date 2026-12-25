@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "splashsharp",
+  "version": "${version}",
+  "name": "splashsharp",
+  "description": "Enables adaptive sharp bilinear filtering for splash texts.",
+  "authors": [
+    "yungando"
+  ],
+  "contact": {
+    "homepage": "https://github.com/yungando/splashsharp",
+    "sources": "https://github.com/yungando/splashsharp",
+    "issues": "https://github.com/yungando/splashsharp/issues"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/splashsharp/icon.png",
+  "environment": "client",
+  "mixins": [
+    "splashsharp.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
